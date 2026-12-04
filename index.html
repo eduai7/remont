@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Автосервис в Юнусабаде</title>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&amp;family=Manrope:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0;background:#150d26}
+a{color:#c4b5fd}a:hover{color:#ede9fe}
+input,select,textarea{font:inherit;font-size:16px;color:#f3eeff;background:#150d26;border:1px solid #4a3678;border-radius:12px;padding:12px 14px;width:100%;box-sizing:border-box;min-height:48px}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:2px solid #d9ff4a;outline-offset:2px}
+input::placeholder,textarea::placeholder{color:#9a8bbf}
+.nav a{color:#d8ccf5;text-decoration:none}.nav a:hover{color:#fff}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</helmet>
+<div style="background: #150d26; color: #f3eeff; font-family: Manrope, system-ui, sans-serif; font-size: 16px; line-height: 1.55; overflow-x: clip">
+
+<header style="position: sticky; top: 0; z-index: 5; background: #150d26; border-bottom: 1px solid #2c1d4d">
+<div style="max-width: 1240px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; gap: 12px 28px; align-items: center; justify-content: space-between">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #f3eeff">
+<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#6d28d9"></rect><path d="M19 6 11 19h6l-2 9 8-13h-6z" fill="#d9ff4a"></path></svg>
+<span style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 17px">[Название]</span>
+</a>
+<nav class="nav" style="display: flex; flex-wrap: wrap; gap: 6px 22px; font-weight: 500; font-size: 15px">
+<a href="#about">О сервисе</a><a href="#services">Услуги</a><a href="#reviews">Отзывы</a><a href="#location">Локация</a><a href="#contacts">Контакты</a>
+</nav>
+<a href="#request" style="background: {{accent}}; color: #150d26; font-weight: 700; text-decoration: none; padding: 12px 20px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Оставить заявку</a>
+</div>
+</header>
+
+<section id="top" style="background: #1d1236">
+<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 80px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 460px; display: flex; flex-direction: column; gap: 22px; align-items: flex-start">
+<span style="background: #2c1d4d; color: #d8ccf5; padding: 8px 14px; border-radius: 999px; font-size: 14px; font-weight: 500">Юнусабад, рядом с Mega Planet</span>
+<h1 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(34px, 5vw, 54px); line-height: 1.08; text-wrap: balance">Ремонт Chevrolet и электромобилей — чисто, качественно, без переплат</h1>
+<p style="margin: 0; font-size: 18px; color: #cdbfee; max-width: 560px">Ремонтируем всё: от двигателя и ходовой до электрики и батарей электрокаров. Чистый цех, аккуратные мастера, средние цены.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center">
+<a href="#request" style="background: {{accent}}; color: #150d26; font-weight: 700; font-size: 17px; text-decoration: none; padding: 16px 28px; border-radius: 999px">Записаться на ремонт</a>
+<a href="#services" style="color: #f3eeff; font-weight: 500; text-decoration: none; padding: 16px 24px; border-radius: 999px; border: 1px solid #4a3678">Смотреть услуги</a>
+</div>
+<div style="display: flex; align-items: center; gap: 14px; background: #2c1d4d; border-radius: 16px; padding: 14px 18px">
+<span style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 30px; color: {{accent}}">−10%</span>
+<span style="color: #e4dafa">на первый ремонт для новых клиентов</span>
+</div>
+</div>
+<div style="flex: 1 1 420px; position: relative; min-height: 360px; background: #2a1950; border-radius: 28px; overflow: hidden">
+<svg viewBox="0 0 520 380" style="position: absolute; inset: 0; width: 100%; height: 100%" role="img" aria-label="Автомобиль на подъёмнике в сервисе">
+<rect x="0" y="290" width="520" height="90" fill="#21143f"></rect>
+<g stroke="#3f2a70" stroke-width="2"><line x1="0" y1="290" x2="520" y2="290"></line><line x1="60" y1="60" x2="60" y2="290"></line><line x1="460" y1="60" x2="460" y2="290"></line></g>
+<rect x="40" y="40" width="40" height="250" rx="6" fill="#3a2668"></rect><rect x="440" y="40" width="40" height="250" rx="6" fill="#3a2668"></rect>
+<rect x="80" y="214" width="360" height="12" rx="4" fill="#6d28d9"></rect>
+<path d="M110 196c6-30 28-48 62-54l46-30c14-9 30-14 48-14h70c18 0 32 6 44 18l34 30c34 4 52 22 56 50v8H110z" fill="#8b5cf6"></path>
+<path d="M222 118h60v34h-92zm72 0h46c10 0 18 4 24 12l20 22h-90z" fill="#2a1950"></path>
+<path d="M110 196h330v10H110z" fill="#5b21b6"></path>
+<circle cx="178" cy="206" r="28" fill="#150d26"></circle><circle cx="178" cy="206" r="12" fill="#a78bfa"></circle>
+<circle cx="372" cy="206" r="28" fill="#150d26"></circle><circle cx="372" cy="206" r="12" fill="#a78bfa"></circle>
+<path d="M410 158h22" stroke="#ede9fe" stroke-width="5" stroke-linecap="round"></path>
+<circle cx="460" cy="92" r="34" fill="#d9ff4a"></circle><path d="M464 70 450 96h11l-4 20 15-27h-11z" fill="#150d26"></path>
+<g fill="#3f2a70"><rect x="120" y="318" width="80" height="10" rx="5"></rect><rect x="240" y="318" width="140" height="10" rx="5"></rect></g>
+</svg>
+</div>
+</div>
+</section>
+
+<section id="about" style="max-width: 1240px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1">Наш сервис</h2>
+<p style="margin: 0; font-size: 18px; color: #cdbfee; max-width: 760px">Мы работаем в основном с Chevrolet и электромобилями, но берём в ремонт любые машины. Машину оставляют в чистом цеху, а не в гараже с лужами масла.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
+<div style="background: #21153a; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 8px"><strong style="font-size: 19px">Качество на высоте</strong><span style="color: #cdbfee">Опытные мастера, проверка после каждого ремонта.</span></div>
+<div style="background: #21153a; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 8px"><strong style="font-size: 19px">Чистота и порядок</strong><span style="color: #cdbfee">Чистый цех, чехлы на сиденья и руль, машину возвращаем чистой.</span></div>
+<div style="background: #21153a; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 8px"><strong style="font-size: 19px">Средние цены</strong><span style="color: #cdbfee">Без накруток: сначала говорим стоимость, потом ремонтируем.</span></div>
+<div style="background: #21153a; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 8px"><strong style="font-size: 19px">Chevrolet и электрокары</strong><span style="color: #cdbfee">Cobalt, Gentra, Malibu, Nexia, Spark, а также BYD, Zeekr, Leapmotor и другие.</span></div>
+</div>
+</section>
+
+<section id="services" style="background: #1d1236">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1">Услуги</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px">
+<div style="background: #2a1950; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 18px">Компьютерная диагностика</strong><span style="color: #cdbfee">Находим причину неисправности до начала ремонта.</span></div>
+<div style="background: #2a1950; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 18px">Ремонт электромобилей</strong><span style="color: #cdbfee">Диагностика батареи, электроники и систем зарядки.</span></div>
+<div style="background: #2a1950; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 18px">Ремонт двигателя</strong><span style="color: #cdbfee">От замены ремня ГРМ до капитального ремонта.</span></div>
+<div style="background: #2a1950; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 18px">Ходовая часть</strong><span style="color: #cdbfee">Подвеска, рулевое управление, тормоза.</span></div>
+<div style="background: #2a1950; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 18px">Автоэлектрика</strong><span style="color: #cdbfee">Проводка, стартер, генератор, датчики, свет.</span></div>
+<div style="background: #2a1950; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 18px">ТО и замена масла</strong><span style="color: #cdbfee">Масло, фильтры, жидкости, плановое обслуживание.</span></div>
+<div style="background: #2a1950; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 18px">Кузов и покраска</strong><span style="color: #cdbfee">Рихтовка, покраска, полировка.</span></div>
+<div style="background: #2a1950; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 10px"><strong style="font-size: 18px">Кондиционер</strong><span style="color: #cdbfee">Заправка, поиск утечек, ремонт климата.</span></div>
+</div>
+<p style="margin: 0; color: #cdbfee">Не нашли свою проблему? Опишите её в заявке — ремонтируем всё.</p>
+</div>
+</section>
+
+<section id="reviews" style="max-width: 1240px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: baseline; justify-content: space-between">
+<h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1">Отзывы</h2>
+<span style="font-size: 14px; color: #9a8bbf">Шаблон: замените реальными отзывами клиентов</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px">
+<figure style="margin: 0; background: #21153a; border: 1px dashed #4a3678; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 14px"><blockquote style="margin: 0; color: #cdbfee">[Текст отзыва клиента]</blockquote><figcaption style="font-weight: 700">[Имя клиента] · [Модель машины]</figcaption></figure>
+<figure style="margin: 0; background: #21153a; border: 1px dashed #4a3678; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 14px"><blockquote style="margin: 0; color: #cdbfee">[Текст отзыва клиента]</blockquote><figcaption style="font-weight: 700">[Имя клиента] · [Модель машины]</figcaption></figure>
+<figure style="margin: 0; background: #21153a; border: 1px dashed #4a3678; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 14px"><blockquote style="margin: 0; color: #cdbfee">[Текст отзыва клиента]</blockquote><figcaption style="font-weight: 700">[Имя клиента] · [Модель машины]</figcaption></figure>
+</div>
+</section>
+
+<section id="request" style="background: #2a1950">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 18px">
+<h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1">Оставьте заявку</h2>
+<p style="margin: 0; font-size: 18px; color: #e4dafa">Перезвоним, уточним проблему и запишем на удобное время. На первый ремонт — скидка 10%.</p>
+</div>
+<div style="flex: 1 1 480px; background: #150d26; border-radius: 24px; padding: 28px">
+<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 12px; padding: 24px 0">
+<strong style="font-family: Unbounded, sans-serif; font-size: 24px; color: {{accent}}">Заявка принята</strong>
+<span style="color: #cdbfee">Спасибо, {{name}}! Мы свяжемся с вами в ближайшее время.</span>
+<button type="button" onClick="{{reset}}" style="align-self: flex-start; margin-top: 8px; background: none; border: 1px solid #4a3678; color: #f3eeff; border-radius: 999px; padding: 12px 20px; font: inherit; cursor: pointer; min-height: 44px">Отправить ещё одну</button>
+</div>
+</sc-if>
+<sc-if value="{{notSent}}" hint-placeholder-val="{{ true }}">
+<form onSubmit="{{submit}}" style="display: flex; flex-direction: column; gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">Имя<input type="text" value="{{name}}" onChange="{{onName}}" placeholder="Как к вам обращаться" autocomplete="name"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">Телефон<input type="tel" value="{{phone}}" onChange="{{onPhone}}" placeholder="+998 __ ___ __ __" autocomplete="tel"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">Машина<select value="{{car}}" onChange="{{onCar}}"><option>Chevrolet Cobalt</option><option>Chevrolet Gentra</option><option>Chevrolet Malibu</option><option>Chevrolet Nexia / Spark</option><option>Электромобиль</option><option>Другая марка</option></select></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-weight: 500">Что случилось<textarea rows="3" value="{{note}}" onChange="{{onNote}}" placeholder="Например: стучит подвеска, горит Check Engine"></textarea></label>
+<sc-if value="{{err}}" hint-placeholder-val="{{ false }}"><span style="color: #fda4af">Укажите имя и телефон.</span></sc-if>
+<button type="submit" style="background: {{accent}}; color: #150d26; border: 0; border-radius: 999px; padding: 16px 24px; font: inherit; font-weight: 700; font-size: 17px; cursor: pointer; min-height: 52px">Отправить заявку</button>
+</form>
+</sc-if>
+</div>
+</div>
+</section>
+
+<section id="location" style="max-width: 1240px; margin: 0 auto; padding: 80px 24px; display: flex; flex-direction: column; gap: 28px">
+<h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1">Как нас найти</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: stretch">
+<div style="flex: 2 1 480px; position: relative; min-height: 340px; background: #21153a; border-radius: 24px; overflow: hidden">
+<svg viewBox="0 0 640 340" preserveAspectRatio="xMidYMid slice" style="position: absolute; inset: 0; width: 100%; height: 100%" role="img" aria-label="Схема: сервис рядом с ТЦ Mega Planet, Юнусабад">
+<g stroke="#3a2668" stroke-width="18" fill="none"><path d="M-10 120H650"></path><path d="M220-10V350"></path><path d="M-10 260C200 250 420 280 650 230"></path></g>
+<g stroke="#2c1d4d" stroke-width="8" fill="none"><path d="M460-10V350"></path><path d="M-10 40H650"></path></g>
+<rect x="250" y="146" width="140" height="84" rx="12" fill="#4a3678"></rect>
+<text x="320" y="194" text-anchor="middle" fill="#ede9fe" font-family="Manrope, sans-serif" font-size="15" font-weight="700">Mega Planet</text>
+<path d="M420 112c0-19 15-34 34-34s34 15 34 34c0 26-34 56-34 56s-34-30-34-56z" fill="#d9ff4a"></path>
+<circle cx="454" cy="112" r="12" fill="#150d26"></circle>
+</svg>
+</div>
+<div style="flex: 1 1 280px; background: #21153a; border-radius: 24px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<strong style="font-size: 19px">Юнусабадский район</strong>
+<span style="color: #cdbfee">Рядом с ТЦ Mega Planet. [Точный адрес и ориентир]</span>
+<span style="color: #cdbfee">[Часы работы, например: ежедневно 9:00–20:00]</span>
+<a href="https://yandex.uz/maps/?text=Mega%20Planet%20Tashkent" style="margin-top: auto; text-align: center; font-weight: 700; text-decoration: none; color: #150d26; background: {{accent}}; padding: 14px 20px; border-radius: 999px">Открыть в Яндекс Картах</a>
+</div>
+</div>
+</section>
+
+<footer id="contacts" style="background: #0f091c; border-top: 1px solid #2c1d4d">
+<div style="max-width: 1240px; margin: 0 auto; padding: 64px 24px 40px; display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 700; font-size: clamp(28px, 3.4vw, 40px); line-height: 1.1">Контакты</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px">
+<div style="background: #1a1030; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 4px"><span style="color: #9a8bbf; font-size: 14px">Телефон</span><strong style="font-size: 18px; white-space: nowrap">[+998 XX XXX XX XX]</strong></div>
+<div style="background: #1a1030; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 4px"><span style="color: #9a8bbf; font-size: 14px">Telegram</span><strong style="font-size: 18px">[@username]</strong></div>
+<div style="background: #1a1030; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 4px"><span style="color: #9a8bbf; font-size: 14px">Instagram</span><strong style="font-size: 18px">[@instagram]</strong></div>
+<div style="background: #1a1030; border-radius: 20px; padding: 22px; display: flex; flex-direction: column; gap: 4px"><span style="color: #9a8bbf; font-size: 14px">Адрес</span><strong style="font-size: 18px">Юнусабад, у Mega Planet</strong></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between; color: #9a8bbf; font-size: 14px; border-top: 1px solid #2c1d4d; padding-top: 24px"><span>© 2026 [Название]. Ремонт Chevrolet и электромобилей в Ташкенте.</span><a href="#top">Наверх</a></div>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#d9ff4a","options":["#d9ff4a","#a78bfa","#f0abfc","#67e8f9"]},"$preview":{"width":1440,"height":3800}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { name: '', phone: '', car: 'Chevrolet Cobalt', note: '', sent: false, err: false };
+  }
+  renderVals() {
+    const s = this.state;
+    const set = (k) => (e) => this.setState({ [k]: e.target.value, err: false });
+    return {
+      accent: this.props.accent ?? '#d9ff4a',
+      name: s.name, phone: s.phone, car: s.car, note: s.note,
+      sent: s.sent, notSent: !s.sent, err: s.err,
+      onName: set('name'), onPhone: set('phone'), onCar: set('car'), onNote: set('note'),
+      submit: (e) => {
+        e.preventDefault();
+        if (!s.name.trim() || s.phone.replace(/\D/g, '').length < 9) { this.setState({ err: true }); return; }
+        this.setState({ sent: true });
+      },
+      reset: () => this.setState({ name: '', phone: '', note: '', sent: false, err: false })
+    };
+  }
+}
+</script>
+</body>
+</html>
